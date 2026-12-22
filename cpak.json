@@ -4,7 +4,7 @@
   "name": "Tor Browser Launcher",
   "description": "Download, verify and launch Tor Browser.",
   "version": "0.3.9",
-  "image": "ghcr.io/containerpak/tor-browser-launcher@sha256:9e79148f8caf4da1d708f12336cb042556d65be0befea67412ea488b988a9f3c",
+  "image": "ghcr.io/containerpak/tor-browser-launcher@sha256:5d002dd4004ef6412a11440703686f565f2fa033807cda223f66171e1056066f",
   "binaries": [
     "/usr/bin/torbrowser-launcher"
   ],
